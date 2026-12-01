@@ -2,9 +2,9 @@
 
 The one-page overview of Lyst, ready to print, attach or forward.
 
-**[Download the PDF](one-pager/lyst-one-pager.pdf)** · [Open the page (HTML)](https://github.com/MoRohn/lyst/blob/main/docs/one-pager/lyst-one-pager.html)
+**[Download the PDF](https://raw.githubusercontent.com/MoRohn/lyst/main/docs/one-pager/lyst-one-pager.pdf)** · [Open the page (HTML)](https://github.com/MoRohn/lyst/blob/main/docs/one-pager/lyst-one-pager.html)
 
-<p align="center"><img src="one-pager/lyst-one-pager.png" alt="Lyst one-page product overview: the promise, three principles, the product map, what you can ask, trust built in, key numbers and stated limits" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/MoRohn/lyst/main/docs/one-pager/lyst-one-pager.png" alt="Lyst one-page product overview: the promise, three principles, the product map, what you can ask, trust built in, key numbers and stated limits" width="100%"></p>
 
 ## In one paragraph
 

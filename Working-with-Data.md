@@ -20,8 +20,8 @@ Tables become dataset versions with a source hash; text becomes cited knowledge,
 files, password-protected files and images (there is no OCR) are refused in plain words.
 
 <table><tr>
-<td width="50%"><img src="images/screens/upload-review.png" alt="Add data: two tables found, a total row that does not add up called out, Load it or Discard"><br><b>A look before loading</b></td>
-<td width="50%"><img src="images/screens/source-health.png" alt="A degraded source's dialog: the action, the cause, failures and retries, and the table it feeds"><br><b>A degraded source</b>: the action, the cause and what it feeds</td>
+<td width="50%"><img src="https://raw.githubusercontent.com/MoRohn/lyst/main/docs/images/upload-review.png" alt="Add data: two tables found, a total row that does not add up called out, Load it or Discard"><br><b>A look before loading</b></td>
+<td width="50%"><img src="https://raw.githubusercontent.com/MoRohn/lyst/main/docs/images/source-health.png" alt="A degraded source's dialog: the action, the cause, failures and retries, and the table it feeds"><br><b>A degraded source</b>: the action, the cause and what it feeds</td>
 </tr></table>
 
 ## Connectors
@@ -69,8 +69,8 @@ ambiguous synonyms, dangling terms and stale definitions. Each metric shows **wh
 definition, compiled SQL, source and origin, contract, quality and everything downstream.
 
 <table><tr>
-<td width="50%"><img src="images/screens/dataset-contract.png" alt="The contract Lyst drafted for a dataset"><br><b>Contract</b>: drafted from the data</td>
-<td width="50%"><img src="images/screens/metric-lineage.png" alt="A metric definition: how it is calculated, where the number comes from, versions"><br><b>Definition</b>: where the number comes from</td>
+<td width="50%"><img src="https://raw.githubusercontent.com/MoRohn/lyst/main/docs/images/dataset-contract.png" alt="The contract Lyst drafted for a dataset"><br><b>Contract</b>: drafted from the data</td>
+<td width="50%"><img src="https://raw.githubusercontent.com/MoRohn/lyst/main/docs/images/metric-lineage.png" alt="A metric definition: how it is calculated, where the number comes from, versions"><br><b>Definition</b>: where the number comes from</td>
 </tr></table>
 
 ## Contracts and lineage
@@ -86,7 +86,7 @@ to mark **Valid**, **Fix** or **Exclude**. **Let Lyst resolve** proposes fixes f
 identity the other rows satisfy, each with a reason and a confidence. Approved fixes become a new dataset version with
 **Undo**. "Is our data clean?" checks every dataset you can read, worst first.
 
-<p align="center"><img src="images/screens/quality-review.png" alt="Quality view with Lyst suggesting a value at high confidence and Valid, Fix and Exclude" width="85%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/MoRohn/lyst/main/docs/images/quality-review.png" alt="Quality view with Lyst suggesting a value at high confidence and Valid, Fix and Exclude" width="85%"></p>
 
 ## Derived datasets
 

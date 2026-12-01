@@ -54,8 +54,8 @@ and a **dry run**. Activation is approval-gated, and the owner's permission is r
 ([docs/EVENTS.md](https://github.com/MoRohn/lyst/blob/main/docs/EVENTS.md)).
 
 <table><tr>
-<td width="50%"><img src="images/screens/work.png" alt="Brain, Work: needs you, activity filters and recurring"><br><b>Brain › Work</b>: needs you, activity and recurring runs</td>
-<td width="50%"><img src="images/screens/event-rules.png" alt="Event rules, each with its ceiling and risk, two on and one waiting for approval"><br><b>Event rules</b>: each with a ceiling, risk and approval</td>
+<td width="50%"><img src="https://raw.githubusercontent.com/MoRohn/lyst/main/docs/images/work.png" alt="Brain, Work: needs you, activity filters and recurring"><br><b>Brain › Work</b>: needs you, activity and recurring runs</td>
+<td width="50%"><img src="https://raw.githubusercontent.com/MoRohn/lyst/main/docs/images/event-rules.png" alt="Event rules, each with its ceiling and risk, two on and one waiting for approval"><br><b>Event rules</b>: each with a ceiling, risk and approval</td>
 </tr></table>
 
 ## Approvals that explain themselves

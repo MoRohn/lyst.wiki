@@ -27,7 +27,7 @@ value, extra spaces, numbers, dates or flags stored as text, empty and constant 
 fences, and duplicate and near-duplicate rows. It names the strongest relationships between columns (Pearson r,
 Cramér's V) and proposes a **cleaning plan**. Outliers are flagged, never dropped.
 
-<p align="center"><img src="images/explore-answer.png" alt="An exploration answer: rows and columns read, the things to clean or check, how full each column is, and what to do" width="90%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/MoRohn/lyst/main/docs/wiki/images/explore-answer.png" alt="An exploration answer: rows and columns read, the things to clean or check, how full each column is, and what to do" width="90%"></p>
 
 ## Start labeling unlabeled data
 
@@ -44,7 +44,7 @@ functions for the messages"**. On the cleaned data, Lyst:
 A table without text is segmented on standardised numbers and one-hot categories, each group described by what sets
 it apart, with unusual rows (robust z above 3.5) flagged. Checks cover separation, balance and rule conflict.
 
-<p align="center"><img src="images/labels-answer.png" alt="A labeling answer: topics with their words, labeling functions with coverage and conflict, and rows to label first" width="90%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/MoRohn/lyst/main/docs/wiki/images/labels-answer.png" alt="A labeling answer: topics with their words, labeling functions with coverage and conflict, and rows to label first" width="90%"></p>
 
 ## Audit labels people made
 
@@ -71,7 +71,7 @@ and labeling functions as **editable literals**, and it prints the same column a
 Run on the same data, the script **reproduces Lyst's figures**: the tests run the scripts and compare them with what
 Lyst reported (`tests/test_explore.py`), including the same Krippendorff's alpha for a label audit.
 
-<p align="center"><img src="images/python-code.png" alt="Python code under an answer, ready to download as a script or notebook" width="90%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/MoRohn/lyst/main/docs/wiki/images/python-code.png" alt="Python code under an answer, ready to download as a script or notebook" width="90%"></p>
 
 Source: [`src/lyst/analyst/explore.py`](https://github.com/MoRohn/lyst/blob/main/src/lyst/analyst/explore.py),
 [`eda_kit.py`](https://github.com/MoRohn/lyst/blob/main/src/lyst/analyst/eda_kit.py),

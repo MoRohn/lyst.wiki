@@ -31,8 +31,8 @@ configured model may suggest the page's question, subtitle and KPI order; it nev
 rebuild into a staging folder and replace the published extracts only when every check passes.
 
 <table><tr>
-<td width="55%"><img src="images/screens/dash-overview-light.png" alt="A generated dashboard: KPI cards, trend with forecast and breakdowns"><br><b>A dashboard from a sentence</b></td>
-<td width="45%"><img src="images/screens/report-rebuild.png" alt="A report whose metric definition changed, with the reason and a Rebuild it button"><br><b>Needs rebuilding</b>: the reason and one-click repair</td>
+<td width="55%"><img src="https://raw.githubusercontent.com/MoRohn/lyst/main/docs/images/dash-overview-light.png" alt="A generated dashboard: KPI cards, trend with forecast and breakdowns"><br><b>A dashboard from a sentence</b></td>
+<td width="45%"><img src="https://raw.githubusercontent.com/MoRohn/lyst/main/docs/images/report-rebuild.png" alt="A report whose metric definition changed, with the reason and a Rebuild it button"><br><b>Needs rebuilding</b>: the reason and one-click repair</td>
 </tr></table>
 
 ## Everything stays current

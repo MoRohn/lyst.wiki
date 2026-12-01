@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="images/lyst-logo-on-dark.svg">
-    <img src="images/lyst-logo.svg" alt="Lyst" width="150">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MoRohn/lyst/main/docs/wiki/images/lyst-logo-on-dark.svg">
+    <img src="https://raw.githubusercontent.com/MoRohn/lyst/main/docs/wiki/images/lyst-logo.svg" alt="Lyst" width="150">
   </picture>
 </p>
 
@@ -26,8 +26,8 @@ assumption behind it. **Every number comes from a query, whether or not a model 
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="images/product-map-dark.svg">
-    <img src="images/product-map-light.svg" alt="Lyst product map: requests arrive from Home, the agent bar, schedules, events and the API; the engine's Guard, analyst loop, runtime, data, semantic and knowledge layers and the encrypted store turn them into verified answers, evidence, artifacts, Python, approvals and events" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MoRohn/lyst/main/docs/wiki/images/product-map-dark.svg">
+    <img src="https://raw.githubusercontent.com/MoRohn/lyst/main/docs/wiki/images/product-map-light.svg" alt="Lyst product map: requests arrive from Home, the agent bar, schedules, events and the API; the engine's Guard, analyst loop, runtime, data, semantic and knowledge layers and the encrypted store turn them into verified answers, evidence, artifacts, Python, approvals and events" width="100%">
   </picture>
 </p>
 
@@ -80,20 +80,20 @@ Each number above is taken from the repository's own documents: the
 <table>
   <tr>
     <td width="50%"><picture>
-      <source media="(prefers-color-scheme: dark)" srcset="images/screens/analyst-dark.png">
-      <img src="images/screens/analyst-light.png" alt="Lyst answering why operating margin declined, with the verified finding first">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MoRohn/lyst/main/docs/images/analyst-dark.png">
+      <img src="https://raw.githubusercontent.com/MoRohn/lyst/main/docs/images/analyst-light.png" alt="Lyst answering why operating margin declined, with the verified finding first">
     </picture><br><b>A verified answer</b>: finding, trust line, one chart, what to do</td>
     <td width="50%"><picture>
-      <source media="(prefers-color-scheme: dark)" srcset="images/screens/data-dark.png">
-      <img src="images/screens/data.png" alt="Data drawn as a flow from sources through datasets to approved metrics">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MoRohn/lyst/main/docs/images/data-dark.png">
+      <img src="https://raw.githubusercontent.com/MoRohn/lyst/main/docs/images/data.png" alt="Data drawn as a flow from sources through datasets to approved metrics">
     </picture><br><b>Data</b>: from source to the metrics it feeds</td>
   </tr>
   <tr>
     <td><picture>
-      <source media="(prefers-color-scheme: dark)" srcset="images/screens/brain-dark.png">
-      <img src="images/screens/brain.png" alt="Brain: a map of metrics, datasets, terms, memories and answers">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MoRohn/lyst/main/docs/images/brain-dark.png">
+      <img src="https://raw.githubusercontent.com/MoRohn/lyst/main/docs/images/brain.png" alt="Brain: a map of metrics, datasets, terms, memories and answers">
     </picture><br><b>Brain</b>: a map of what Lyst knows</td>
-    <td><img src="images/screens/quality-review.png" alt="Data quality review with Lyst proposing a fix and a person deciding"><br><b>Data quality review</b>: Lyst proposes, a person decides</td>
+    <td><img src="https://raw.githubusercontent.com/MoRohn/lyst/main/docs/images/quality-review.png" alt="Data quality review with Lyst proposing a fix and a person deciding"><br><b>Data quality review</b>: Lyst proposes, a person decides</td>
   </tr>
 </table>
 

@@ -5,8 +5,8 @@ Streamlit interface that talks to it only over HTTP. Distributed services come l
 calls for them.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/product-map-dark.svg">
-  <img src="images/product-map-light.svg" alt="Lyst product map: inputs, the engine's layers and outputs" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MoRohn/lyst/main/docs/wiki/images/product-map-dark.svg">
+  <img src="https://raw.githubusercontent.com/MoRohn/lyst/main/docs/wiki/images/product-map-light.svg" alt="Lyst product map: inputs, the engine's layers and outputs" width="100%">
 </picture>
 
 ```
@@ -40,8 +40,8 @@ code never imports the UI.
 ## The analyst loop
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/analyst-loop-dark.svg">
-  <img src="images/analyst-loop-light.svg" alt="The analyst loop" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MoRohn/lyst/main/docs/wiki/images/analyst-loop-dark.svg">
+  <img src="https://raw.githubusercontent.com/MoRohn/lyst/main/docs/wiki/images/analyst-loop-light.svg" alt="The analyst loop" width="100%">
 </picture>
 
 `Understand → Contextualize → Plan → Investigate → Execute → Validate → Interpret/Deliver → Learn`

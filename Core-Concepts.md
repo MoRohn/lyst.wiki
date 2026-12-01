@@ -28,8 +28,8 @@ permission:
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="images/analyst-loop-dark.svg">
-    <img src="images/analyst-loop-light.svg" alt="The analyst loop: Understand, Contextualize, Plan, Investigate, Execute, Validate, Deliver, Learn, around the rule that every number comes from a query" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MoRohn/lyst/main/docs/wiki/images/analyst-loop-dark.svg">
+    <img src="https://raw.githubusercontent.com/MoRohn/lyst/main/docs/wiki/images/analyst-loop-light.svg" alt="The analyst loop: Understand, Contextualize, Plan, Investigate, Execute, Validate, Deliver, Learn, around the rule that every number comes from a query" width="100%">
   </picture>
 </p>
 

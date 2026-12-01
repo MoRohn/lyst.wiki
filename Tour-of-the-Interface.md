@@ -11,8 +11,8 @@ The interface is a Streamlit app that talks to the engine only over HTTP; it nev
 ## Home
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/screens/home-dark.png">
-  <img src="images/screens/home.png" alt="Home: Lyst's mark over What should Lyst work on?, the composer, three starter questions and the dock" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MoRohn/lyst/main/docs/images/home-dark.png">
+  <img src="https://raw.githubusercontent.com/MoRohn/lyst/main/docs/images/home.png" alt="Home: Lyst's mark over What should Lyst work on?, the composer, three starter questions and the dock" width="100%">
 </picture>
 
 One question, **"What should Lyst work on?"**, and a composer that grows as you write. Lyst's mark above it shows
@@ -24,8 +24,8 @@ page.
 ## Data
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/screens/data-dark.png">
-  <img src="images/screens/data.png" alt="Data as a flow: files feed datasets, each drawn by its column shape, which feed approved metrics" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MoRohn/lyst/main/docs/images/data-dark.png">
+  <img src="https://raw.githubusercontent.com/MoRohn/lyst/main/docs/images/data.png" alt="Data as a flow: files feed datasets, each drawn by its column shape, which feed approved metrics" width="100%">
 </picture>
 
 A flow from where data comes from, through the datasets (each drawn as its column *shape*), to the approved metrics
@@ -37,8 +37,8 @@ tab, and How the data connects.
 ## Brain
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/screens/brain-dark.png">
-  <img src="images/screens/brain.png" alt="Brain: a field of metrics, datasets and terms gathered by kind beside what Lyst learned lately" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MoRohn/lyst/main/docs/images/brain-dark.png">
+  <img src="https://raw.githubusercontent.com/MoRohn/lyst/main/docs/images/brain.png" alt="Brain: a field of metrics, datasets and terms gathered by kind beside what Lyst learned lately" width="100%">
 </picture>
 
 A map of what Lyst knows: metrics, datasets, terms, memories and answers, with filters and a search that matches as
@@ -48,13 +48,13 @@ Specializations.
 
 | | |
 |---|---|
-| <img src="images/screens/brain-picked.png" alt="Brain with Operating margin picked: only its link to Monthly P&L is drawn"><br>**Pick a thing**: only its relationships are drawn | <img src="images/screens/work.png" alt="Brain, Work: needs you, activity filters and recurring"><br>**Brain › Work**: needs you, activity and recurring runs |
+| <img src="https://raw.githubusercontent.com/MoRohn/lyst/main/docs/images/brain-picked.png" alt="Brain with Operating margin picked: only its link to Monthly P&L is drawn"><br>**Pick a thing**: only its relationships are drawn | <img src="https://raw.githubusercontent.com/MoRohn/lyst/main/docs/images/work.png" alt="Brain, Work: needs you, activity filters and recurring"><br>**Brain › Work**: needs you, activity and recurring runs |
 
 ## Settings
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/screens/settings-dark.png">
-  <img src="images/screens/settings.png" alt="Settings: seven sections with one thing to look at from Lyst's own check of the setup" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MoRohn/lyst/main/docs/images/settings-dark.png">
+  <img src="https://raw.githubusercontent.com/MoRohn/lyst/main/docs/images/settings.png" alt="Settings: seven sections with one thing to look at from Lyst's own check of the setup" width="100%">
 </picture>
 
 Seven sections: **Account**, **Workspaces**, **Connections**, **Models & Voice**, **Privacy & Security**,

@@ -25,16 +25,16 @@ asked, names the period it used, and says plainly when it cannot answer.
 
 <table>
   <tr>
-    <td width="45%"><img src="images/screens/what-if.png" alt="A what-if answer labelled hypothetical, with its inputs"><br><b>A what-if answer</b>: hypothetical, with its inputs</td>
-    <td width="55%"><img src="images/screens/what-if-explore.png" alt="The What if explorer with driver sliders and a 90% range from 2,000 simulations"><br><b>What if…? Explore</b>: move the drivers, see what moves it most</td>
+    <td width="45%"><img src="https://raw.githubusercontent.com/MoRohn/lyst/main/docs/images/what-if.png" alt="A what-if answer labelled hypothetical, with its inputs"><br><b>A what-if answer</b>: hypothetical, with its inputs</td>
+    <td width="55%"><img src="https://raw.githubusercontent.com/MoRohn/lyst/main/docs/images/what-if-explore.png" alt="The What if explorer with driver sliders and a 90% range from 2,000 simulations"><br><b>What if…? Explore</b>: move the drivers, see what moves it most</td>
   </tr>
 </table>
 
 ## Anatomy of an answer
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/screens/analyst-dark.png">
-  <img src="images/screens/analyst-light.png" alt="An answer: Verified badge, finding, why it matters, trust line, one chart and what to do" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MoRohn/lyst/main/docs/images/analyst-dark.png">
+  <img src="https://raw.githubusercontent.com/MoRohn/lyst/main/docs/images/analyst-light.png" alt="An answer: Verified badge, finding, why it matters, trust line, one chart and what to do" width="100%">
 </picture>
 
 | Part | What it holds |
@@ -58,7 +58,7 @@ Under every answer are four menus and one block of next steps:
 - **Next** shows Lyst's top-ranked suggestion as a card with one button (Run now, Watch it), then one row of
   follow-ups that never repeats what the answer already shows.
 
-<p align="center"><img src="images/screens/verdict.png" alt="Keep watch, Download, Share and More, and Is this right? with Right, Partly, Wrong and Undo" width="85%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/MoRohn/lyst/main/docs/images/verdict.png" alt="Keep watch, Download, Share and More, and Is this right? with Right, Partly, Wrong and Undo" width="85%"></p>
 
 ## Is this right?
 
@@ -72,7 +72,7 @@ COGS ratio or operating margin", then offers each metric with its definition, a 
 (approved by another admin), or your own words. The choices come from the workspace, never a model's guess, and
 every pick is re-checked and audited.
 
-<p align="center"><img src="images/screens/needs-you.png" alt="An answer asking which margin you mean, with choices" width="70%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/MoRohn/lyst/main/docs/images/needs-you.png" alt="An answer asking which margin you mean, with choices" width="70%"></p>
 
 A segment the data does not have ("Revenue in Atlantis last quarter") stops the question and lists the members that
 exist, instead of answering for the whole metric as if it were that segment.
